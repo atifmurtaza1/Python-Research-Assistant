@@ -1,0 +1,51 @@
+# Environment and secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded and generated files
+downloads/*
+results/*
+
+# Nested unrelated project
+Atif-Portfolio-Site/
+
+# IDE files
+.vscode/
+.idea/# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Downloaded files and generated results
+downloads/*
+results/*
+
+# Keep folder structure
+!downloads/.gitkeep
+!results/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+# Generated package metadata
+*.egg-info/
+
+# Editor backup files
+*.save
